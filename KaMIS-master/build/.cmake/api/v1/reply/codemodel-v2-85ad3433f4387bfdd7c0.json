@@ -1,0 +1,832 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-61172ba7c6513367fee1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						4,
+						5,
+						6,
+						8,
+						11,
+						12,
+						13
+					]
+				},
+				{
+					"build" : "wmis",
+					"jsonFile" : "directory-wmis-Debug-717be9c6023e2a0a4df7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "2.8.9"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "wmis",
+					"targetIndexes" : 
+					[
+						1,
+						3,
+						7,
+						9,
+						10,
+						14
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "KaMIS",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						4,
+						5,
+						6,
+						8,
+						11,
+						12,
+						13
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "components",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1,
+						3,
+						7,
+						9,
+						10,
+						14
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-Debug-2755ff2f855be71e27f9.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ALL_BUILD::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-ALL_BUILD-Debug-11d636b6d9f72b6692fc.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-Debug-670b8117929b687ce753.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "branch_reduce::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-branch_reduce-Debug-44bff294a434977df56f.json",
+					"name" : "branch_reduce",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "graphchecker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-graphchecker-Debug-280120f7525b0162ab06.json",
+					"name" : "graphchecker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libfiles::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libfiles-Debug-b302522b50f27b00f546.json",
+					"name" : "libfiles",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libkaffpa::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libkaffpa-Debug-6c5cc8115ed061f02ae7.json",
+					"name" : "libkaffpa",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "libkaffpa2::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-libkaffpa2-Debug-fd7cc70c8b0c2a726662.json",
+					"name" : "libkaffpa2",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libonlinemis::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libonlinemis-Debug-418f02fec662bd2615ca.json",
+					"name" : "libonlinemis",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "libsources::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-libsources-Debug-667e01022ff701ce3089.json",
+					"name" : "libsources",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "merge_graph_weights::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-merge_graph_weights-Debug-226c64ef3298177f4993.json",
+					"name" : "merge_graph_weights",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "online_mis::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-online_mis-Debug-abd85ae1a34736d51db7.json",
+					"name" : "online_mis",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "redumis::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-redumis-Debug-efb4fd2f1e7f7a93f698.json",
+					"name" : "redumis",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sort_adjacencies::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sort_adjacencies-Debug-f655215fa3a436943ea7.json",
+					"name" : "sort_adjacencies",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "weighted_ls::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-weighted_ls-Debug-ea9597a92bce1dfbb0ad.json",
+					"name" : "weighted_ls",
+					"projectIndex" : 1
+				}
+			]
+		},
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-57b8e84d177835c00f96.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						4,
+						5,
+						6,
+						8,
+						11,
+						12,
+						13
+					]
+				},
+				{
+					"build" : "wmis",
+					"jsonFile" : "directory-wmis-Release-717be9c6023e2a0a4df7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "2.8.9"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "wmis",
+					"targetIndexes" : 
+					[
+						1,
+						3,
+						7,
+						9,
+						10,
+						14
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "KaMIS",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						4,
+						5,
+						6,
+						8,
+						11,
+						12,
+						13
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "components",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1,
+						3,
+						7,
+						9,
+						10,
+						14
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-Release-2755ff2f855be71e27f9.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ALL_BUILD::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-ALL_BUILD-Release-11d636b6d9f72b6692fc.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-Release-670b8117929b687ce753.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "branch_reduce::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-branch_reduce-Release-4fa5529fc9cf980073c3.json",
+					"name" : "branch_reduce",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "graphchecker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-graphchecker-Release-c714191626a2ca649996.json",
+					"name" : "graphchecker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libfiles::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libfiles-Release-f828b3a85f9b6b9bfb43.json",
+					"name" : "libfiles",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libkaffpa::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libkaffpa-Release-8a73bddf0682b76b1a41.json",
+					"name" : "libkaffpa",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "libkaffpa2::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-libkaffpa2-Release-3e0ec941b69b8a500bbe.json",
+					"name" : "libkaffpa2",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libonlinemis::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libonlinemis-Release-3deb9618897db2ca1b9b.json",
+					"name" : "libonlinemis",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "libsources::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-libsources-Release-201115fcb3f1789fdd3f.json",
+					"name" : "libsources",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "merge_graph_weights::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-merge_graph_weights-Release-744f886121038a6dc50f.json",
+					"name" : "merge_graph_weights",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "online_mis::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-online_mis-Release-003aad29461b8fd3dfca.json",
+					"name" : "online_mis",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "redumis::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-redumis-Release-71aee102b4acba631789.json",
+					"name" : "redumis",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sort_adjacencies::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sort_adjacencies-Release-64289aa77a6d85c54eab.json",
+					"name" : "sort_adjacencies",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "weighted_ls::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-weighted_ls-Release-56fa9733557e232faeb0.json",
+					"name" : "weighted_ls",
+					"projectIndex" : 1
+				}
+			]
+		},
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-MinSizeRel-a92d0a5440cb5296cece.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						4,
+						5,
+						6,
+						8,
+						11,
+						12,
+						13
+					]
+				},
+				{
+					"build" : "wmis",
+					"jsonFile" : "directory-wmis-MinSizeRel-717be9c6023e2a0a4df7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "2.8.9"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "wmis",
+					"targetIndexes" : 
+					[
+						1,
+						3,
+						7,
+						9,
+						10,
+						14
+					]
+				}
+			],
+			"name" : "MinSizeRel",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "KaMIS",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						4,
+						5,
+						6,
+						8,
+						11,
+						12,
+						13
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "components",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1,
+						3,
+						7,
+						9,
+						10,
+						14
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-MinSizeRel-2755ff2f855be71e27f9.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ALL_BUILD::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-ALL_BUILD-MinSizeRel-11d636b6d9f72b6692fc.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-MinSizeRel-670b8117929b687ce753.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "branch_reduce::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-branch_reduce-MinSizeRel-4fd632ca8efdcc71d719.json",
+					"name" : "branch_reduce",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "graphchecker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-graphchecker-MinSizeRel-fa7a9282be8ad14cbf0a.json",
+					"name" : "graphchecker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libfiles::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libfiles-MinSizeRel-a279489bb4ef9628f648.json",
+					"name" : "libfiles",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libkaffpa::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libkaffpa-MinSizeRel-8d3f270dcf54779f52e2.json",
+					"name" : "libkaffpa",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "libkaffpa2::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-libkaffpa2-MinSizeRel-5d7dc4574ca8facdbd4f.json",
+					"name" : "libkaffpa2",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libonlinemis::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libonlinemis-MinSizeRel-6d0aece38f3a8900b604.json",
+					"name" : "libonlinemis",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "libsources::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-libsources-MinSizeRel-2fe645da98652b4d1f68.json",
+					"name" : "libsources",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "merge_graph_weights::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-merge_graph_weights-MinSizeRel-30deb8bd5aa1b4825484.json",
+					"name" : "merge_graph_weights",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "online_mis::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-online_mis-MinSizeRel-61bc54759d33c4be43c4.json",
+					"name" : "online_mis",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "redumis::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-redumis-MinSizeRel-13cd63f8d63a2c75022f.json",
+					"name" : "redumis",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sort_adjacencies::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sort_adjacencies-MinSizeRel-742db50b9d1ae6564549.json",
+					"name" : "sort_adjacencies",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "weighted_ls::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-weighted_ls-MinSizeRel-3832ec3bd7fd95026a2b.json",
+					"name" : "weighted_ls",
+					"projectIndex" : 1
+				}
+			]
+		},
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-RelWithDebInfo-de3602fb83237548b3bf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						4,
+						5,
+						6,
+						8,
+						11,
+						12,
+						13
+					]
+				},
+				{
+					"build" : "wmis",
+					"jsonFile" : "directory-wmis-RelWithDebInfo-717be9c6023e2a0a4df7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "2.8.9"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "wmis",
+					"targetIndexes" : 
+					[
+						1,
+						3,
+						7,
+						9,
+						10,
+						14
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "KaMIS",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						4,
+						5,
+						6,
+						8,
+						11,
+						12,
+						13
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "components",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1,
+						3,
+						7,
+						9,
+						10,
+						14
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-RelWithDebInfo-2755ff2f855be71e27f9.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ALL_BUILD::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-ALL_BUILD-RelWithDebInfo-11d636b6d9f72b6692fc.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-RelWithDebInfo-670b8117929b687ce753.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "branch_reduce::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-branch_reduce-RelWithDebInfo-ad9181863114ce106453.json",
+					"name" : "branch_reduce",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "graphchecker::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-graphchecker-RelWithDebInfo-961370c2e267eab36f05.json",
+					"name" : "graphchecker",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libfiles::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libfiles-RelWithDebInfo-3bd2c438742c3449cc39.json",
+					"name" : "libfiles",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libkaffpa::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libkaffpa-RelWithDebInfo-ee8ed829967caac9f560.json",
+					"name" : "libkaffpa",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "libkaffpa2::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-libkaffpa2-RelWithDebInfo-66f2499570207c05113b.json",
+					"name" : "libkaffpa2",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libonlinemis::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libonlinemis-RelWithDebInfo-79c666e87a7c7046a9ef.json",
+					"name" : "libonlinemis",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "libsources::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-libsources-RelWithDebInfo-0bdab8ce3325afed0788.json",
+					"name" : "libsources",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "merge_graph_weights::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-merge_graph_weights-RelWithDebInfo-fcb075647992c956d275.json",
+					"name" : "merge_graph_weights",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "online_mis::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-online_mis-RelWithDebInfo-9b86ac666b73ebd75909.json",
+					"name" : "online_mis",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "redumis::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-redumis-RelWithDebInfo-204696e6ae27d8f3e8e0.json",
+					"name" : "redumis",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sort_adjacencies::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sort_adjacencies-RelWithDebInfo-dc16c0e9994d8c126ec3.json",
+					"name" : "sort_adjacencies",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "weighted_ls::@47a3f542e5152e74a2bf",
+					"jsonFile" : "target-weighted_ls-RelWithDebInfo-ed0c2fc2c2bfacbdd559.json",
+					"name" : "weighted_ls",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build",
+		"source" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

@@ -1,0 +1,873 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "wmis/MinSizeRel/merge_graph_weights.exe"
+		},
+		{
+			"path" : "wmis/MinSizeRel/merge_graph_weights.pdb"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"include_directories"
+		],
+		"files" : 
+		[
+			"wmis/CMakeLists.txt",
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 178,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 81,
+				"parent" : 2
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 48,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 49,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 50,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 51,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 52,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 53,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 54,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 55,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 56,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 57,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 58,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 59,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 60,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 61,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 130,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "/DWIN32 /D_WINDOWS /W3 /GR /EHsc /MD /O1 /Ob1 /DNDEBUG -std:c++14   -openmp"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/extern/argtable3-3.0.3"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/app"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/argtable3-3.0.3"
+				},
+				{
+					"backtrace" : 7,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/lib"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/lib/io"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/lib/partition"
+				},
+				{
+					"backtrace" : 10,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/lib/partition/uncoarsening/refinement/quotient_graph_refinement/flow_refinement"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/lib/tools"
+				},
+				{
+					"backtrace" : 12,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP"
+				},
+				{
+					"backtrace" : 13,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP/lib"
+				},
+				{
+					"backtrace" : 14,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP/lib/io"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP/lib/partition"
+				},
+				{
+					"backtrace" : 16,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP/lib/partition/uncoarsening/refinement/quotient_graph_refinement/flow_refinement"
+				},
+				{
+					"backtrace" : 17,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP/lib/tools"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/lib/data_structure"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/lib/data_structure/priority_queues"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/lib/mis"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/lib/mis/ils"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/lib/mis/initial_mis"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/lib/mis/kernel"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP/app"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP/interface"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP/lib/algorithms"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP/lib/data_structure"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP/lib/data_structure/matrix"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP/lib/data_structure/priority_queues"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP/lib/parallel_mh"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP/lib/parallel_mh/exchange"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/extern/KaHIP/lib/parallel_mh/galinier_combine"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "14"
+			},
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"id" : "libkaffpa2::@47a3f542e5152e74a2bf"
+		},
+		{
+			"id" : "libsources::@47a3f542e5152e74a2bf"
+		},
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "merge_graph_weights::@47a3f542e5152e74a2bf",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "/DWIN32 /D_WINDOWS /W3 /GR /EHsc /MD /O1 /Ob1 /DNDEBUG",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "/machine:x64 /INCREMENTAL:NO /subsystem:console",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "merge_graph_weights",
+	"nameOnDisk" : "merge_graph_weights.exe",
+	"paths" : 
+	{
+		"build" : "wmis",
+		"source" : "wmis"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "Object Libraries",
+			"sourceIndexes" : 
+			[
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "wmis/app/merge_graph_weights.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/graph_hierarchy.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/strongly_connected_components.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/topological_sort.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/push_relabel.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/graph_io.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/quality_metrics.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/random_functions.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/graph_extractor.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/misc.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/partition_snapshooter.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/graph_partitioner.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/wcycle_partitioner.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/coarsening.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/contraction.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/edge_ratings.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/matching.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/random_matching.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/path.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/gpa_matching.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/path_set.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/node_ordering.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/size_constraint_label_propagation.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/initial_partitioning.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/initial_partitioner.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/initial_partition_bipartition.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/initial_refinement.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/bipartition.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/initial_node_separator.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/uncoarsening.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/area_bfs.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/vertex_separator_algorithm.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/vertex_separator_flow_solver.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/greedy_neg_cycle.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/problem_factory.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/augmented_Qgraph.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/mixed_refinement.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/label_propagation_refinement.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/refinement.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/two_way_fm.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/two_way_flow_refinement.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/boundary_bfs.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/cut_flow_problem_solver.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/most_balanced_minimum_cuts.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/quotient_graph_refinement.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/complete_boundary.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/partial_boundary.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/quotient_graph_scheduling.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/simple_quotient_graph_scheduler.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/active_block_quotient_graph_scheduler.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/kway_graph_refinement.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/kway_graph_refinement_core.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/kway_graph_refinement_commons.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/augmented_Qgraph_fabric.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/advanced_models.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/multitry_kway_fm.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/greedy_ns_local_search.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/fm_ns_local_search.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/localized_fm_ns_local_search.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/cycle_search.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/cycle_refinement.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libkaffpa2.dir/$(Configuration)/tabu_search.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libsources.dir/$(Configuration)/mis_log.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libsources.dir/$(Configuration)/ils.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libsources.dir/$(Configuration)/local_search.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libsources.dir/$(Configuration)/greedy_mis.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libsources.dir/$(Configuration)/greedy_vertex.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libsources.dir/$(Configuration)/random_mis.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libsources.dir/$(Configuration)/initial_mis.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libsources.dir/$(Configuration)/mis_permutation.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libsources.dir/$(Configuration)/candidate_list.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libsources.dir/$(Configuration)/operation_log.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libsources.dir/$(Configuration)/bucket_array.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libsources.dir/$(Configuration)/branch_and_reduce_algorithm.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libsources.dir/$(Configuration)/reductions.obj",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/wmis/libsources.dir/$(Configuration)/argtable3.obj",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "EXECUTABLE"
+}

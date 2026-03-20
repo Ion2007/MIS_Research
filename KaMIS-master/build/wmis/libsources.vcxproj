@@ -1,0 +1,318 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{B7BD35E1-F506-38D3-9E4F-3DE82BFF3368}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>libsources</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">libsources.dir\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">libsources.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">libsources</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">libsources.dir\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">libsources.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">libsources</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">libsources.dir\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">libsources.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">libsources</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">libsources.dir\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">libsources.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">libsources</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\aayan\OneDrive\Desktop\KaMIS-master\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\ils;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\kernel;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\interface;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\matrix;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\exchange;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\galinier_combine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\aayan\OneDrive\Desktop\KaMIS-master\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\ils;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\kernel;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\interface;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\matrix;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\exchange;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\galinier_combine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\aayan\OneDrive\Desktop\KaMIS-master\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\ils;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\kernel;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\interface;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\matrix;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\exchange;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\galinier_combine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\aayan\OneDrive\Desktop\KaMIS-master\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\ils;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\kernel;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\interface;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\matrix;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\exchange;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\galinier_combine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\aayan\OneDrive\Desktop\KaMIS-master\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\ils;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\kernel;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\interface;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\matrix;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\exchange;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\galinier_combine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\aayan\OneDrive\Desktop\KaMIS-master\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\ils;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\kernel;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\interface;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\matrix;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\exchange;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\galinier_combine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\aayan\OneDrive\Desktop\KaMIS-master\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\ils;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\kernel;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\interface;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\matrix;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\exchange;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\galinier_combine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\aayan\OneDrive\Desktop\KaMIS-master\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\ils;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\kernel;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\interface;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\matrix;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\exchange;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\galinier_combine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\aayan\OneDrive\Desktop\KaMIS-master\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\ils;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\kernel;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\interface;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\matrix;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\exchange;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\galinier_combine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\aayan\OneDrive\Desktop\KaMIS-master\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\ils;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\kernel;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\interface;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\matrix;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\exchange;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\galinier_combine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\aayan\OneDrive\Desktop\KaMIS-master\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\ils;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\kernel;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\interface;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\matrix;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\exchange;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\galinier_combine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\aayan\OneDrive\Desktop\KaMIS-master\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\argtable3-3.0.3;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\io;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\ils;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\kernel;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\app;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\interface;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\matrix;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\priority_queues;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\exchange;C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\parallel_mh\galinier_combine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/aayan/OneDrive/Desktop/KaMIS-master -BC:/Users/aayan/OneDrive/Desktop/KaMIS-master/build --check-stamp-file C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/wmis/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\wmis\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/aayan/OneDrive/Desktop/KaMIS-master -BC:/Users/aayan/OneDrive/Desktop/KaMIS-master/build --check-stamp-file C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/wmis/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\wmis\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/aayan/OneDrive/Desktop/KaMIS-master -BC:/Users/aayan/OneDrive/Desktop/KaMIS-master/build --check-stamp-file C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/wmis/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\wmis\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/aayan/OneDrive/Desktop/KaMIS-master/wmis/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/aayan/OneDrive/Desktop/KaMIS-master -BC:/Users/aayan/OneDrive/Desktop/KaMIS-master/build --check-stamp-file C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/wmis/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\wmis\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\tools\mis_log.cpp" />
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\ils\ils.cpp" />
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\ils\local_search.cpp" />
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis\greedy_mis.cpp" />
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis\greedy_vertex.cpp" />
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis\random_mis.cpp" />
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\initial_mis\initial_mis.cpp" />
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\mis_permutation.cpp" />
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\candidate_list.cpp" />
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\operation_log.cpp" />
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\data_structure\priority_queues\bucket_array.cpp" />
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\kernel\branch_and_reduce_algorithm.cpp" />
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\lib\mis\kernel\reductions.cpp" />
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\extern\argtable3-3.0.3\argtable3.c" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\ZERO_CHECK.vcxproj">
+      <Project>{575D50A0-0C61-343F-9EAB-EAEDA35D592B}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

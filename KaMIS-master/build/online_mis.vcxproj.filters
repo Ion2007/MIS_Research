@@ -1,0 +1,285 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\app\online_mis.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\graph_hierarchy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\strongly_connected_components.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\topological_sort.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\push_relabel.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\graph_io.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\quality_metrics.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\random_functions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\graph_extractor.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\misc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\partition_snapshooter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\graph_partitioner.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\wcycle_partitioner.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\coarsening.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\contraction.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\edge_ratings.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\node_ordering.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\size_constraint_label_propagation.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\matching.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\random_matching.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\path.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\gpa_matching.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\path_set.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\initial_partitioning.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\initial_partitioner.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\initial_partition_bipartition.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\initial_refinement.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\bipartition.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\uncoarsening.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\vertex_separator_algorithm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\vertex_separator_flow_solver.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\greedy_neg_cycle.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\problem_factory.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\augmented_Qgraph.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\refinement.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\mixed_refinement.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\two_way_fm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\two_way_flow_refinement.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\boundary_bfs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\most_balanced_minimum_cuts.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\cut_flow_problem_solver.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\quotient_graph_refinement.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\complete_boundary.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\partial_boundary.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\quotient_graph_scheduling.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\simple_quotient_graph_scheduler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\active_block_quotient_graph_scheduler.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\kway_graph_refinement.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\kway_graph_refinement_core.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\label_propagation_refinement.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\kway_graph_refinement_commons.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\augmented_Qgraph_fabric.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\advanced_models.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\multitry_kway_fm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\cycle_search.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\cycle_refinement.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\tabu_search.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libkaffpa.dir\$(Configuration)\kaHIP_interface.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\mis_log.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\ils.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\local_search.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\greedy_mis.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\greedy_vertex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\random_mis.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\initial_mis.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\mis_permutation.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\candidate_list.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\operation_log.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\bucket_array.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\population_mis.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\reduction_evolution.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\bipartite_vertex_cover.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\branch_and_reduce_algorithm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\modified.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\separator_pool.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\combine.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\cover_combine.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\separator_combine.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\multiway_combine.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\full_reductions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\MaximumMatching.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\parallel_reductions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\Graph.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\Utility.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libfiles.dir\$(Configuration)\argtable3.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libonlinemis.dir\$(Configuration)\online_ils.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libonlinemis.dir\$(Configuration)\local_search_online.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libonlinemis.dir\$(Configuration)\greedy_mis_online.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\libonlinemis.dir\$(Configuration)\mis_permutation_online.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Object Libraries">
+      <UniqueIdentifier>{BA5BD5EA-06A1-31CD-93AF-19ECEDB80E10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{9ADE8297-A7BF-3F0C-AB04-D112A349FCC1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,336 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "libonlinemis.dir/MinSizeRel/online_ils.obj"
+		},
+		{
+			"path" : "libonlinemis.dir/MinSizeRel/local_search_online.obj"
+		},
+		{
+			"path" : "libonlinemis.dir/MinSizeRel/greedy_mis_online.obj"
+		},
+		{
+			"path" : "libonlinemis.dir/MinSizeRel/mis_permutation_online.obj"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"include_directories"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 202,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 81,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 83,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 84,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 86,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 87,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 88,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 89,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 90,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 91,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 92,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 93,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 94,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 96,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 97,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 98,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 99,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 100,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 101,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 102,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 103,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 104,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "/DWIN32 /D_WINDOWS /W3 /GR /EHsc /MD /O1 /Ob1 /DNDEBUG   -openmp"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 2,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/extern/argtable3-3.0.3"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master"
+				},
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/app"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/extern/KaHIP"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/extern/KaHIP/interface"
+				},
+				{
+					"backtrace" : 7,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/extern/KaHIP/lib"
+				},
+				{
+					"backtrace" : 8,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/extern/KaHIP/lib/data_structure"
+				},
+				{
+					"backtrace" : 9,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/extern/KaHIP/lib/io"
+				},
+				{
+					"backtrace" : 10,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/extern/KaHIP/lib/partition"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/extern/KaHIP/lib/partition/uncoarsening/refinement/quotient_graph_refinement/flow_refinement"
+				},
+				{
+					"backtrace" : 12,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/extern/KaHIP/lib/partition/uncoarsening/refinement/cycle_improvements"
+				},
+				{
+					"backtrace" : 13,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/extern/KaHIP/lib/tools"
+				},
+				{
+					"backtrace" : 14,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/lib"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/lib/mis"
+				},
+				{
+					"backtrace" : 16,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/lib/mis/evolutionary"
+				},
+				{
+					"backtrace" : 17,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/lib/mis/evolutionary/combine"
+				},
+				{
+					"backtrace" : 18,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/lib/mis/initial_mis"
+				},
+				{
+					"backtrace" : 19,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/lib/data_structure"
+				},
+				{
+					"backtrace" : 20,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/lib/io"
+				},
+				{
+					"backtrace" : 21,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/lib/tools"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "C:/Users/aayan/OneDrive/Desktop/KaMIS-master/lib/algorithms"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					1
+				],
+				"standard" : "11"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "libonlinemis::@6890427a1f51a3e7e1df",
+	"name" : "libonlinemis",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lib/mis/ils/online_ils.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lib/mis/ils/local_search_online.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lib/mis/initial_mis/greedy_mis_online.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "lib/data_structure/mis_permutation_online.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "OBJECT_LIBRARY"
+}

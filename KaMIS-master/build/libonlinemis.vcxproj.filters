@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\lib\mis\ils\online_ils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\lib\mis\ils\local_search_online.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\lib\mis\initial_mis\greedy_mis_online.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\lib\data_structure\mis_permutation_online.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{9ADE8297-A7BF-3F0C-AB04-D112A349FCC1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

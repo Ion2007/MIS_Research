@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\build\CMakeFiles\af0e94b0867925906b61c54a76db31bc\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{B58E489F-FA25-3251-BD77-2BF40D16FC18}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,17 @@
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/CMakeFiles/libfiles.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/CMakeFiles/libkaffpa.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/CMakeFiles/libonlinemis.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/CMakeFiles/redumis.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/CMakeFiles/graphchecker.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/CMakeFiles/sort_adjacencies.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/CMakeFiles/online_mis.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/CMakeFiles/INSTALL.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/wmis/CMakeFiles/libkaffpa2.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/wmis/CMakeFiles/libsources.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/wmis/CMakeFiles/branch_reduce.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/wmis/CMakeFiles/weighted_ls.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/wmis/CMakeFiles/merge_graph_weights.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/wmis/CMakeFiles/INSTALL.dir
+C:/Users/aayan/OneDrive/Desktop/KaMIS-master/build/wmis/CMakeFiles/ALL_BUILD.dir

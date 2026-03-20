@@ -1,0 +1,69 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "libfiles::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "libkaffpa::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "libonlinemis::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "redumis::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "graphchecker::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "online_mis::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "sort_adjacencies::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "branch_reduce::@47a3f542e5152e74a2bf"
+		},
+		{
+			"id" : "libkaffpa2::@47a3f542e5152e74a2bf"
+		},
+		{
+			"id" : "merge_graph_weights::@47a3f542e5152e74a2bf"
+		},
+		{
+			"id" : "libsources::@47a3f542e5152e74a2bf"
+		},
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "weighted_ls::@47a3f542e5152e74a2bf"
+		}
+	],
+	"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+	"isGeneratorProvided" : true,
+	"name" : "ALL_BUILD",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

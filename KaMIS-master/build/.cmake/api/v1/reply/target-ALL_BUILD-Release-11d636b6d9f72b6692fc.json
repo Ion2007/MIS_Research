@@ -1,0 +1,48 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"wmis/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "branch_reduce::@47a3f542e5152e74a2bf"
+		},
+		{
+			"id" : "libkaffpa2::@47a3f542e5152e74a2bf"
+		},
+		{
+			"id" : "merge_graph_weights::@47a3f542e5152e74a2bf"
+		},
+		{
+			"id" : "libsources::@47a3f542e5152e74a2bf"
+		},
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "weighted_ls::@47a3f542e5152e74a2bf"
+		}
+	],
+	"id" : "ALL_BUILD::@47a3f542e5152e74a2bf",
+	"isGeneratorProvided" : true,
+	"name" : "ALL_BUILD",
+	"paths" : 
+	{
+		"build" : "wmis",
+		"source" : "wmis"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

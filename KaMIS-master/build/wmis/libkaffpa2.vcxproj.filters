@@ -1,0 +1,196 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\data_structure\graph_hierarchy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms\strongly_connected_components.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms\topological_sort.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms\push_relabel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\io\graph_io.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools\quality_metrics.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools\random_functions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools\graph_extractor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools\misc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\tools\partition_snapshooter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\graph_partitioner.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\w_cycles\wcycle_partitioner.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\coarsening\coarsening.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\coarsening\contraction.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\coarsening\edge_rating\edge_ratings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\coarsening\matching\matching.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\coarsening\matching\random_matching.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\coarsening\matching\gpa\path.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\coarsening\matching\gpa\gpa_matching.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\coarsening\matching\gpa\path_set.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\coarsening\clustering\node_ordering.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\coarsening\clustering\size_constraint_label_propagation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\initial_partitioning\initial_partitioning.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\initial_partitioning\initial_partitioner.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\initial_partitioning\initial_partition_bipartition.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\initial_partitioning\initial_refinement\initial_refinement.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\initial_partitioning\bipartition.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\initial_partitioning\initial_node_separator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\uncoarsening.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\separator\area_bfs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\separator\vertex_separator_algorithm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\separator\vertex_separator_flow_solver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\cycle_improvements\greedy_neg_cycle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\cycle_improvements\problem_factory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\cycle_improvements\augmented_Qgraph.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\mixed_refinement.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\label_propagation_refinement\label_propagation_refinement.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\refinement.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\2way_fm_refinement\two_way_fm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement\two_way_flow_refinement.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement\boundary_bfs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement\flow_solving_kernel\cut_flow_problem_solver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\flow_refinement\most_balanced_minimum_cuts\most_balanced_minimum_cuts.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\quotient_graph_refinement.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\complete_boundary.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\partial_boundary.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\quotient_graph_scheduling\quotient_graph_scheduling.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\quotient_graph_scheduling\simple_quotient_graph_scheduler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\quotient_graph_refinement\quotient_graph_scheduling\active_block_quotient_graph_scheduler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\kway_graph_refinement\kway_graph_refinement.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\kway_graph_refinement\kway_graph_refinement_core.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\kway_graph_refinement\kway_graph_refinement_commons.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\cycle_improvements\augmented_Qgraph_fabric.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\cycle_improvements\advanced_models.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\kway_graph_refinement\multitry_kway_fm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\node_separators\greedy_ns_local_search.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\node_separators\fm_ns_local_search.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\node_separators\localized_fm_ns_local_search.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\algorithms\cycle_search.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\cycle_improvements\cycle_refinement.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\extern\KaHIP\lib\partition\uncoarsening\refinement\tabu_search\tabu_search.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\aayan\OneDrive\Desktop\KaMIS-master\wmis\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{9ADE8297-A7BF-3F0C-AB04-D112A349FCC1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
